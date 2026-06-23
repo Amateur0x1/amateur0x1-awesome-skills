@@ -1,15 +1,10 @@
 # awesome-skills
 
-我个人收集的好用 [CatPaw](https://github.com/anthropics/catpaw) Skills。都是日常工作中觉得顺手的，欢迎自取。
+我个人收集的好用 AI Coding Skills。都是日常工作中觉得顺手的，欢迎自取。
 
 ## 使用方式
 
-每个 skill 是一个独立的文件夹，包含一个 `SKILL.md` 描述文件。复制到你的 CatPaw 环境即可使用：
-
-```bash
-# 复制到个人 skills 目录
-cp -r <skill-dir> ~/.catpaw/skills/
-```
+每个 skill 是一个独立的文件夹，包含一个 `SKILL.md` 描述文件和相关资源文件。
 
 ## Skills 列表
 
