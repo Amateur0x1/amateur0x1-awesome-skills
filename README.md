@@ -1,6 +1,6 @@
 # awesome-skills
 
-A curated collection of useful skills for [CatPaw](https://github.com/anthropics/catpaw).
+My personal collection of useful skills for [CatPaw](https://github.com/anthropics/catpaw). These are skills I find handy in my day-to-day workflow — feel free to grab anything that looks useful to you.
 
 ## Usage
 
