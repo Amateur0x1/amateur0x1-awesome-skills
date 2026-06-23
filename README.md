@@ -11,6 +11,12 @@ Each skill is a self-contained directory with a `SKILL.md` descriptor. You can i
 cp -r <skill-dir> ~/.catpaw/skills/
 ```
 
+## Skills
+
+| Skill | Description |
+|-------|-------------|
+| [vercel-design](skills/vercel-design/) | Vercel's Geist design system tokens (Light & Dark themes) — colors, typography, spacing, components. |
+
 ## Structure
 
 ```
@@ -18,7 +24,8 @@ cp -r <skill-dir> ~/.catpaw/skills/
 ├── README.md
 └── skills/
     └── <skill-name>/
-        └── SKILL.md
+        ├── SKILL.md
+        └── ...
 ```
 
 ## License
