@@ -1,5 +1,7 @@
 # awesome-skills
 
+[中文说明](README.zh-CN.md)
+
 My personal collection of useful skills for [CatPaw](https://github.com/anthropics/catpaw). These are skills I find handy in my day-to-day workflow — feel free to grab anything that looks useful to you.
 
 ## Usage
